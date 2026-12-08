@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0051-n-queens) |
 | [0063-unique-paths-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0064-minimum-path-sum) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -473,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0077-combinations) |
 | [0140-word-break-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0301-remove-invalid-parentheses) |
@@ -668,4 +670,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1201-ugly-number-iii) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
