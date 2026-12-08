@@ -321,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0043-multiply-strings) |
 | [0139-word-break](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0140-word-break-ii) |
+| [0214-shortest-palindrome](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0214-shortest-palindrome) |
 | [0301-remove-invalid-parentheses](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0301-remove-invalid-parentheses) |
 | [0336-palindrome-pairs](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0336-palindrome-pairs) |
 | [0678-valid-parenthesis-string](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0678-valid-parenthesis-string) |
@@ -639,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0214-shortest-palindrome) |
 | [0336-palindrome-pairs](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0336-palindrome-pairs) |
 | [3934-smallest-unique-subarray](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/3934-smallest-unique-subarray) |
 ## Monotonic Queue
@@ -652,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Rolling Hash
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -677,4 +680,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0051-n-queens) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
