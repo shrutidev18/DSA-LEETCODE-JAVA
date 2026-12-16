@@ -1,24 +1,22 @@
-import java.util.Arrays;
-
 class Solution {
     public int eraseOverlapIntervals(int[][] intervals) {
-        if (intervals == null || intervals.length == 0) {
-            return 0;
-        }
-        Arrays.sort(intervals, (a, b) -> Integer.compare(a[1], b[1]));
-        int removals = 0;
-        int prevEnd = intervals[0][1]; 
-
-        for (int i = 1; i < intervals.length; i++) {
-            int currentStart = intervals[i][0];
-            int currentEnd = intervals[i][1];
-            if (currentStart < prevEnd) {
-                removals++; 
-            } else {
-                prevEnd = currentEnd;
+        //sort 
+        Arrays.sort(intervals, (a,b) -> Integer.compare(a[1],b[1]));
+        int l = intervals.length;
+        int end = intervals[0][1];
+        int ans =0;
+        for(int i=1;i<l;i++){
+            int sc = intervals[i][0];
+            int ec = intervals[i][1];
+            if(sc<end){
+                ans++;
+                end = Math.min(end, ec);
             }
-        }
+            else{
+                end = ec;
+            }
 
-        return removals;
+        }
+        return ans;
     }
 }
