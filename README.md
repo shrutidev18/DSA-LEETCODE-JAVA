@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0860-lemonade-change) |
 | [0907-sum-of-subarray-minimums](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [0916-word-subsets](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0916-word-subsets) |
+| [0939-minimum-area-rectangle](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0939-minimum-area-rectangle) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1140-stone-game-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1140-stone-game-ii) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0336-palindrome-pairs](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0336-palindrome-pairs) |
 | [0491-non-decreasing-subsequences](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0491-non-decreasing-subsequences) |
 | [0916-word-subsets](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0916-word-subsets) |
+| [0939-minimum-area-rectangle](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0939-minimum-area-rectangle) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1096-brace-expansion-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1357-apply-discount-every-n-orders) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0658-find-k-closest-elements](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0658-find-k-closest-elements) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0939-minimum-area-rectangle](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0939-minimum-area-rectangle) |
 | [1096-brace-expansion-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1096-brace-expansion-ii) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -309,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0367-valid-perfect-square) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0836-rectangle-overlap) |
+| [0939-minimum-area-rectangle](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0939-minimum-area-rectangle) |
 | [1140-stone-game-ii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -412,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0335-self-crossing](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0335-self-crossing) |
 | [0836-rectangle-overlap](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0836-rectangle-overlap) |
+| [0939-minimum-area-rectangle](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/0939-minimum-area-rectangle) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/shrutidev18/DSA-LEETCODE-JAVA/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Longest Increasing Subsequence
 |  |
